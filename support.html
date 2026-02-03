@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Depoto Destek - Sorularınız için destek sayfası. FAQ, dokümantasyon ve iletişim bilgileri.">
+    <title>Destek - Depoto</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">📦</span>
+                    <span class="logo-text">Depoto</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html#features" class="nav-link">Özellikler</a>
+                    <a href="index.html#architecture" class="nav-link">Mimari</a>
+                    <a href="index.html#docs" class="nav-link">Dokümantasyon</a>
+                    <a href="support.html" class="nav-link active">Destek</a>
+                    <a href="privacy.html" class="nav-link">Gizlilik</a>
+                    <a href="https://github.com/MuhammetEmirErkut/implant.valult" class="btn-primary" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                        GitHub
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Support Hero -->
+    <section class="support-hero">
+        <div class="container">
+            <div class="support-hero-content">
+                <h1 class="support-title">Nasıl Yardımcı Olabiliriz?</h1>
+                <p class="support-description">
+                    Depoto ile ilgili sorularınız için buradayız. Aşağıdaki kaynaklardan yararlanabilir veya doğrudan
+                    bizimle iletişime geçebilirsiniz.
+                </p>
+                <div class="search-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    <input type="text" placeholder="Sorunuzu arayın..." id="searchInput">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="quick-links-grid">
+                <a href="#faq" class="quick-link-card">
+                    <div class="quick-link-icon">❓</div>
+                    <h3>Sık Sorulan Sorular</h3>
+                    <p>En çok merak edilen konular</p>
+                </a>
+                <a href="https://github.com/MuhammetEmirErkut/implant.valult/blob/main/README.md"
+                    class="quick-link-card" target="_blank">
+                    <div class="quick-link-icon">📚</div>
+                    <h3>Dokümantasyon</h3>
+                    <p>Detaylı kullanım kılavuzu</p>
+                </a>
+                <a href="https://github.com/MuhammetEmirErkut/implant.valult/issues" class="quick-link-card"
+                    target="_blank">
+                    <div class="quick-link-icon">🐛</div>
+                    <h3>Issue Bildirin</h3>
+                    <p>Hata veya öneri bildirin</p>
+                </a>
+                <a href="#contact" class="quick-link-card">
+                    <div class="quick-link-icon">💬</div>
+                    <h3>İletişim</h3>
+                    <p>Doğrudan bize ulaşın</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sık Sorulan Sorular</h2>
+                <p class="section-description">En çok merak edilen konular hakkında bilgi edinin</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Depoto nedir ve ne işe yarar?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Depoto, modern Flutter uygulamaları geliştirmek için hazırlanmış profesyonel bir uygulama
+                            iskeleti (scaffold) projesidir. Clean Architecture prensipleri, Riverpod state management,
+                            Go Router ve modern best practices ile geliştirilmiştir. Yeni bir Flutter projesi
+                            başlatırken sıfırdan başlamak yerine, Depoto'yu kullanarak hazır bir mimari ve yapı
+                            üzerinden geliştirmeye başlayabilirsiniz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Projeyi nasıl kurarım?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Projeyi kurmak için aşağıdaki adımları izleyin:</p>
+                        <ol>
+                            <li>GitHub reposunu klonlayın:
+                                <code>git clone https://github.com/MuhammetEmirErkut/implant.valult.git</code>
+                            </li>
+                            <li>Proje dizinine gidin: <code>cd implant.valult</code></li>
+                            <li>Bağımlılıkları yükleyin: <code>flutter pub get</code></li>
+                            <li>Code generation çalıştırın:
+                                <code>flutter pub run build_runner build --delete-conflicting-outputs</code>
+                            </li>
+                            <li>Uygulamayı çalıştırın: <code>flutter run</code></li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Hangi Flutter versiyonu gerekli?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Depoto, Flutter SDK 3.0.0 ve üzeri versiyonları desteklemektedir. En iyi deneyim için en
+                            güncel Flutter stable versiyonunu kullanmanızı öneririz. Flutter versiyonunuzu kontrol etmek
+                            için <code>flutter --version</code> komutunu kullanabilirsiniz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Yeni bir feature nasıl eklerim?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yeni bir feature eklemek için:</p>
+                        <ol>
+                            <li><code>lib/features/</code> altında yeni bir klasör oluşturun</li>
+                            <li>İçerisinde <code>data/</code>, <code>domain/</code>, ve <code>presentation/</code>
+                                klasörlerini oluşturun</li>
+                            <li>Provider'larınızı tanımlayın</li>
+                            <li>Route'ları <code>app_router.dart</code> dosyasına ekleyin</li>
+                        </ol>
+                        <p>Detaylı bilgi için README.md dosyasındaki "Yeni Feature Ekleme" bölümüne bakabilirsiniz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Code generation neden gerekli?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Depoto, Freezed ve json_serializable gibi paketler kullanır. Bu paketler, immutable sınıflar
+                            ve JSON serialization için otomatik kod üretir. Code generation çalıştırmadan önce, bu
+                            paketlerin kullanıldığı dosyalarda gerekli kod üretilmemiş olacağından derleme hataları
+                            alırsınız. <code>flutter pub run build_runner build --delete-conflicting-outputs</code>
+                            komutu ile bu kodları otomatik olarak üretebilirsiniz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Tema sistemini nasıl özelleştirebilirim?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tema sistemi <code>lib/core/theme/</code> klasöründe bulunur. <code>app_theme.dart</code>
+                            dosyasında renk paletini ve tema ayarlarını özelleştirebilirsiniz. Material Design 3
+                            kullanılmaktadır ve otomatik dark/light tema desteği mevcuttur. Context extensions ile
+                            kolayca tema değerlerine erişebilirsiniz: <code>context.colorScheme.primary</code></p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Firebase entegrasyonu nasıl yapılır?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Depoto, Firebase Core, Auth ve Firestore paketlerini içerir. Firebase entegrasyonu için:</p>
+                        <ol>
+                            <li>Firebase Console'da projenizi oluşturun</li>
+                            <li>FlutterFire CLI kullanarak konfigürasyon dosyalarını oluşturun:
+                                <code>flutterfire configure</code>
+                            </li>
+                            <li><code>main.dart</code> dosyasında Firebase'i başlatın</li>
+                            <li>Firebase servislerini kullanmaya başlayın</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Hata ayıklama için hangi araçlar var?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Depoto, hata ayıklama için şu araçları içerir:</p>
+                        <ul>
+                            <li><strong>Logger:</strong> Detaylı log sistemi ile uygulama akışını takip edebilirsiniz
+                            </li>
+                            <li><strong>Error Handling:</strong> Merkezi hata yönetimi ile hataları yakalayıp
+                                işleyebilirsiniz</li>
+                            <li><strong>Dio Interceptors:</strong> Network isteklerini ve yanıtlarını loglayabilirsiniz
+                            </li>
+                            <li><strong>Flutter DevTools:</strong> Flutter'ın yerleşik geliştirici araçlarını
+                                kullanabilirsiniz</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Projeyi production'a nasıl hazırlarım?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Production için hazırlık adımları:</p>
+                        <ol>
+                            <li>Uygulama adını ve paket adını değiştirin</li>
+                            <li>App icon'u güncelleyin: <code>flutter pub run flutter_launcher_icons</code></li>
+                            <li>API endpoint'lerini production URL'lere güncelleyin</li>
+                            <li>Debug logları devre dışı bırakın</li>
+                            <li>Kod analizi yapın: <code>flutter analyze</code></li>
+                            <li>Release build oluşturun: <code>flutter build apk --release</code> veya
+                                <code>flutter build ios --release</code>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Katkıda bulunmak istiyorum, nasıl yapabilirim?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Katkılarınızı memnuniyetle karşılıyoruz! Katkıda bulunmak için:</p>
+                        <ol>
+                            <li>Projeyi fork edin</li>
+                            <li>Feature branch oluşturun: <code>git checkout -b feature/amazing-feature</code></li>
+                            <li>Değişikliklerinizi commit edin: <code>git commit -m 'Add amazing feature'</code></li>
+                            <li>Branch'inizi push edin: <code>git push origin feature/amazing-feature</code></li>
+                            <li>Pull Request açın</li>
+                        </ol>
+                        <p>Lütfen kod standartlarına uyduğunuzdan ve testlerin başarılı olduğundan emin olun.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">İletişim</h2>
+                <p class="section-description">Sorularınız için bizimle iletişime geçin</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>Issue açın veya pull request gönderin</p>
+                    <a href="https://github.com/MuhammetEmirErkut/implant.valult" class="contact-link" target="_blank">
+                        GitHub'da Görüntüle →
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94"></path>
+                        </svg>
+                    </div>
+                    <h3>Email</h3>
+                    <p>Doğrudan email ile ulaşın</p>
+                    <a href="mailto:support@depoto.dev" class="contact-link">
+                        support@depoto.dev →
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Dokümantasyon</h3>
+                    <p>Detaylı kullanım kılavuzu</p>
+                    <a href="https://github.com/MuhammetEmirErkut/implant.valult/blob/main/README.md"
+                        class="contact-link" target="_blank">
+                        README'yi Oku →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Faydalı Kaynaklar</h2>
+                <p class="section-description">Geliştirme sürecinizde size yardımcı olacak kaynaklar</p>
+            </div>
+            <div class="resources-grid">
+                <a href="https://docs.flutter.dev/" class="resource-card" target="_blank">
+                    <h4>Flutter Dokümantasyonu</h4>
+                    <p>Resmi Flutter dokümantasyonu ve rehberleri</p>
+                </a>
+                <a href="https://riverpod.dev/" class="resource-card" target="_blank">
+                    <h4>Riverpod Dokümantasyonu</h4>
+                    <p>Riverpod state management rehberi</p>
+                </a>
+                <a href="https://pub.dev/packages/go_router" class="resource-card" target="_blank">
+                    <h4>Go Router</h4>
+                    <p>Declarative routing paketi dokümantasyonu</p>
+                </a>
+                <a href="https://pub.dev/packages/freezed" class="resource-card" target="_blank">
+                    <h4>Freezed</h4>
+                    <p>Code generation ve immutable classes</p>
+                </a>
+                <a href="https://firebase.google.com/docs/flutter/setup" class="resource-card" target="_blank">
+                    <h4>Firebase Flutter Setup</h4>
+                    <p>Firebase entegrasyonu rehberi</p>
+                </a>
+                <a href="https://m3.material.io/" class="resource-card" target="_blank">
+                    <h4>Material Design 3</h4>
+                    <p>Material Design 3 tasarım sistemi</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">📦</span>
+                        <span class="logo-text">Depoto</span>
+                    </div>
+                    <p class="footer-description">
+                        Modern ve profesyonel Flutter uygulama iskeleti.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Bağlantılar</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#features">Özellikler</a></li>
+                        <li><a href="index.html#architecture">Mimari</a></li>
+                        <li><a href="index.html#docs">Dokümantasyon</a></li>
+                        <li><a href="support.html">Destek</a></li>
+                        <li><a href="privacy.html">Gizlilik</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Kaynaklar</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://github.com/MuhammetEmirErkut/implant.valult" target="_blank">GitHub</a>
+                        </li>
+                        <li><a href="https://github.com/MuhammetEmirErkut/implant.valult/issues"
+                                target="_blank">Issues</a></li>
+                        <li><a href="https://github.com/MuhammetEmirErkut/implant.valult/blob/main/README.md"
+                                target="_blank">README</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Lisans</h4>
+                    <p class="footer-text">MIT License</p>
+                    <p class="footer-text">© 2026 Depoto</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
